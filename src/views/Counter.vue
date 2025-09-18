@@ -15,6 +15,6 @@
 import { ref } from 'vue'
 import Navbar from "@/components/Navbar.vue";
 
-const count = ref(0)
-const reset = () => { count.value = 0 }
+const count = ref(0);
+const reset = () => { count.value = 0 };
 </script>

@@ -23,13 +23,13 @@
 import { ref, computed } from 'vue'
 import Navbar from "@/components/Navbar.vue";
 
-const faces = ['⚀','⚁','⚂','⚃','⚄','⚅']
-const d1 = ref(null)
-const d2 = ref(null)
+const faces = ['⚀','⚁','⚂','⚃','⚄','⚅'];
+const d1 = ref(null);
+const d2 = ref(null);
 
-const face1 = computed(() => d1.value ? faces[d1.value - 1] : '—')
-const face2 = computed(() => d2.value ? faces[d2.value - 1] : '—')
-const sum = computed(() => (d1.value && d2.value) ? d1.value + d2.value : null)
+const face1 = computed(() => d1.value ? faces[d1.value - 1] : '—');
+const face2 = computed(() => d2.value ? faces[d2.value - 1] : '—');
+const sum = computed(() => (d1.value && d2.value) ? d1.value + d2.value : null);
 
 function roll() {
     d1.value = 1 + Math.floor(Math.random() * 6)
