@@ -38,16 +38,6 @@ function roll() {
 </script>
 
 <style scoped>
-.app {
-    max-width: 400px;
-    margin: 2rem auto;
-    padding: 1rem;
-    text-align: center;
-    font-family: sans-serif;
-    background: #f9f9f9;
-    border-radius: 12px;
-}
-
 .dice-row {
     display: flex;
     gap: 1rem;
